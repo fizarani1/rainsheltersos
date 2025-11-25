@@ -1,0 +1,7 @@
+{
+  "name": "Rain Shelter SOS",
+  "description": "Emergency flood response application connecting those in need with nearby shelters and rescuers. Features SOS alerts and AI-powered shelter finding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
